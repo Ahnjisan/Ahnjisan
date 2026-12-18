@@ -46,7 +46,6 @@ Backend development experience with a growing focus on cloud infrastructure, dis
 
 **📚 In Progress & Planned**
 
-- 📝 **Engineer Information Processing (정보처리기사)** — Practical exam completed, result pending
 - ☁️ **AWS SAA** — Solutions Architect – Associate (Target: 2026)
 - ☸️ **CKA** — Certified Kubernetes Administrator (Target: Feb 2027)
 
